@@ -1,0 +1,1155 @@
+2026-05-08 22:31:54,274 [INFO] ML models loaded successfully
+2026-05-08 22:31:54,302 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-08 22:31:54,302 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-08 22:31:54,303 [INFO]  * Restarting with stat
+2026-05-08 22:31:55,607 [INFO] ML models loaded successfully
+2026-05-08 22:31:55,615 [WARNING]  * Debugger is active!
+2026-05-08 22:31:55,618 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:32:34,699 [INFO] 127.0.0.1 - - [08/May/2026 22:32:34] "GET /api/health HTTP/1.1" 200 -
+2026-05-08 22:32:43,272 [INFO] 127.0.0.1 - - [08/May/2026 22:32:43] "GET /api/variants HTTP/1.1" 200 -
+2026-05-08 22:33:31,365 [INFO] Analyzing file: test_clean.txt
+2026-05-08 22:33:31,367 [ERROR] Error analyzing test_clean.txt
+Traceback (most recent call last):
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\backend\app.py", line 249, in analyze
+    result = ml_engine.predict(file_path=file_path)
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\backend\models\ml_engine.py", line 440, in predict
+    X_scaled = self.scaler.transform(X)
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_data.py", line 1091, in transform
+    check_is_fitted(self)
+    ~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\utils\validation.py", line 1705, in check_is_fitted
+    raise NotFittedError(msg % {"name": type(estimator).__name__})
+sklearn.exceptions.NotFittedError: This StandardScaler instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-05-08 22:33:31,372 [INFO] 127.0.0.1 - - [08/May/2026 22:33:31] "[35m[1mPOST /api/analyze HTTP/1.1[0m" 500 -
+2026-05-08 22:33:31,432 [INFO] Analyzing file: test_encrypted.bin
+2026-05-08 22:33:31,445 [ERROR] Error analyzing test_encrypted.bin
+Traceback (most recent call last):
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\backend\app.py", line 249, in analyze
+    result = ml_engine.predict(file_path=file_path)
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\backend\models\ml_engine.py", line 440, in predict
+    X_scaled = self.scaler.transform(X)
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\preprocessing\_data.py", line 1091, in transform
+    check_is_fitted(self)
+    ~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\utils\validation.py", line 1705, in check_is_fitted
+    raise NotFittedError(msg % {"name": type(estimator).__name__})
+sklearn.exceptions.NotFittedError: This StandardScaler instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-05-08 22:33:31,447 [INFO] 127.0.0.1 - - [08/May/2026 22:33:31] "[35m[1mPOST /api/analyze HTTP/1.1[0m" 500 -
+2026-05-08 22:33:55,167 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-08 22:33:55,353 [INFO]  * Restarting with stat
+2026-05-08 22:33:56,752 [INFO] ML models loaded successfully
+2026-05-08 22:33:56,763 [WARNING]  * Debugger is active!
+2026-05-08 22:33:56,766 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:34:09,258 [INFO] ML models loaded successfully
+2026-05-08 22:34:09,281 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-08 22:34:09,281 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-08 22:34:09,282 [INFO]  * Restarting with stat
+2026-05-08 22:34:10,702 [INFO] ML models loaded successfully
+2026-05-08 22:34:10,712 [WARNING]  * Debugger is active!
+2026-05-08 22:34:10,714 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:34:24,213 [INFO] Analyzing file: test_clean.txt
+2026-05-08 22:34:24,215 [INFO] Analysis complete for 'test_clean.txt': locky=False, variant=clean, confidence=0.35, time=0.02s
+2026-05-08 22:34:24,215 [INFO] 127.0.0.1 - - [08/May/2026 22:34:24] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 22:34:24,345 [INFO] Analyzing file: test_encrypted.bin
+2026-05-08 22:34:24,357 [INFO] Analysis complete for 'test_encrypted.bin': locky=True, variant=unknown-ransomware, confidence=0.75, time=0.01s
+2026-05-08 22:34:24,357 [INFO] 127.0.0.1 - - [08/May/2026 22:34:24] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 22:35:17,325 [INFO] ML models loaded successfully
+2026-05-08 22:35:17,343 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-08 22:35:17,343 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-08 22:35:17,344 [INFO]  * Restarting with stat
+2026-05-08 22:35:18,771 [INFO] ML models loaded successfully
+2026-05-08 22:35:18,780 [WARNING]  * Debugger is active!
+2026-05-08 22:35:18,783 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:35:33,720 [INFO] Analyzing file: test_clean.txt
+2026-05-08 22:35:33,721 [INFO] Analysis complete for 'test_clean.txt': locky=False, variant=clean, confidence=0.35, time=0.02s
+2026-05-08 22:35:33,722 [INFO] 127.0.0.1 - - [08/May/2026 22:35:33] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 22:35:33,859 [INFO] Analyzing file: test_encrypted.bin
+2026-05-08 22:35:33,877 [INFO] Analysis complete for 'test_encrypted.bin': locky=True, variant=unknown-ransomware, confidence=0.75, time=0.02s
+2026-05-08 22:35:33,879 [INFO] 127.0.0.1 - - [08/May/2026 22:35:33] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 22:37:06,227 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-08 22:37:06,414 [INFO]  * Restarting with stat
+2026-05-08 22:37:06,442 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-08 22:37:06,573 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-08 22:37:08,146 [INFO] ML models loaded successfully
+2026-05-08 22:37:08,155 [WARNING]  * Debugger is active!
+2026-05-08 22:37:08,158 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:37:16,199 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-08 22:37:16,483 [INFO]  * Restarting with stat
+2026-05-08 22:37:17,941 [INFO] ML models loaded successfully
+2026-05-08 22:37:17,951 [WARNING]  * Debugger is active!
+2026-05-08 22:37:17,954 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:44:33,855 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-08 22:44:33,856 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-08 22:44:33,862 [INFO]  * Restarting with stat
+2026-05-08 22:44:33,919 [INFO] ML models loaded successfully
+2026-05-08 22:44:35,412 [WARNING]  * Debugger is active!
+2026-05-08 22:44:35,415 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:44:35,487 [INFO] ML models loaded successfully
+2026-05-08 22:44:51,117 [INFO] Analyzing file: test_clean.txt
+2026-05-08 22:44:51,118 [INFO] Analysis complete for 'test_clean.txt': locky=False, variant=clean, confidence=0.35, time=0.02s
+2026-05-08 22:44:51,119 [INFO] 127.0.0.1 - - [08/May/2026 22:44:51] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 22:44:51,270 [INFO] Analyzing file: test_encrypted.bin
+2026-05-08 22:44:51,281 [INFO] Analysis complete for 'test_encrypted.bin': locky=True, variant=unknown-ransomware, confidence=0.75, time=0.01s
+2026-05-08 22:44:51,282 [INFO] 127.0.0.1 - - [08/May/2026 22:44:51] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 22:45:03,555 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-08 22:45:03,749 [INFO]  * Restarting with stat
+2026-05-08 22:45:03,936 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-08 22:45:05,560 [WARNING]  * Debugger is active!
+2026-05-08 22:45:05,566 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:45:05,633 [INFO] ML models loaded successfully
+2026-05-08 22:46:01,827 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-08 22:46:58,649 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-08 22:46:58,649 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-08 22:46:58,651 [INFO]  * Restarting with stat
+2026-05-08 22:46:58,703 [INFO] ML models loaded successfully
+2026-05-08 22:47:00,051 [WARNING]  * Debugger is active!
+2026-05-08 22:47:00,057 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:47:00,118 [INFO] ML models loaded successfully
+2026-05-08 22:47:17,126 [INFO] Analyzing file: test_clean.txt
+2026-05-08 22:47:17,174 [INFO] Analysis complete for 'test_clean.txt': locky=True, variant=clean, confidence=0.68, time=0.07s
+2026-05-08 22:47:17,175 [INFO] 127.0.0.1 - - [08/May/2026 22:47:17] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 22:47:17,334 [INFO] Analyzing file: test_encrypted.bin
+2026-05-08 22:47:17,379 [INFO] Analysis complete for 'test_encrypted.bin': locky=True, variant=locky-thor, confidence=0.57, time=0.05s
+2026-05-08 22:47:17,380 [INFO] 127.0.0.1 - - [08/May/2026 22:47:17] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 22:48:11,426 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-08 22:48:11,599 [INFO]  * Restarting with stat
+2026-05-08 22:48:13,101 [WARNING]  * Debugger is active!
+2026-05-08 22:48:13,105 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:48:13,167 [INFO] ML models loaded successfully
+2026-05-08 22:48:28,157 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-08 22:48:28,157 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-08 22:48:28,159 [INFO]  * Restarting with stat
+2026-05-08 22:48:28,214 [INFO] ML models loaded successfully
+2026-05-08 22:48:29,790 [WARNING]  * Debugger is active!
+2026-05-08 22:48:29,793 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:48:29,856 [INFO] ML models loaded successfully
+2026-05-08 22:48:45,259 [INFO] Analyzing file: test_clean.txt
+2026-05-08 22:48:45,308 [INFO] Analysis complete for 'test_clean.txt': locky=False, variant=clean, confidence=0.68, time=0.07s
+2026-05-08 22:48:45,308 [ERROR] Error analyzing test_clean.txt
+Traceback (most recent call last):
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\backend\app.py", line 269, in analyze
+    return jsonify(response)
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\json\encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bool is not JSON serializable
+2026-05-08 22:48:45,314 [INFO] 127.0.0.1 - - [08/May/2026 22:48:45] "[35m[1mPOST /api/analyze HTTP/1.1[0m" 500 -
+2026-05-08 22:48:45,386 [INFO] Analyzing file: test_encrypted.bin
+2026-05-08 22:48:45,447 [INFO] Analysis complete for 'test_encrypted.bin': locky=True, variant=locky-thor, confidence=0.57, time=0.06s
+2026-05-08 22:48:45,448 [INFO] 127.0.0.1 - - [08/May/2026 22:48:45] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 22:49:17,019 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-08 22:49:17,222 [INFO]  * Restarting with stat
+2026-05-08 22:49:17,432 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-08 22:49:18,967 [WARNING]  * Debugger is active!
+2026-05-08 22:49:18,971 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:49:19,031 [INFO] ML models loaded successfully
+2026-05-08 22:49:28,033 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-08 22:49:28,236 [INFO]  * Restarting with stat
+2026-05-08 22:49:29,726 [WARNING]  * Debugger is active!
+2026-05-08 22:49:29,730 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:49:29,798 [INFO] ML models loaded successfully
+2026-05-08 22:49:39,802 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-08 22:49:39,999 [INFO]  * Restarting with stat
+2026-05-08 22:49:41,499 [WARNING]  * Debugger is active!
+2026-05-08 22:49:41,505 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:49:41,559 [INFO] ML models loaded successfully
+2026-05-08 22:49:55,094 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-08 22:49:55,094 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-08 22:49:55,096 [INFO]  * Restarting with stat
+2026-05-08 22:49:55,142 [INFO] ML models loaded successfully
+2026-05-08 22:49:56,611 [WARNING]  * Debugger is active!
+2026-05-08 22:49:56,614 [INFO]  * Debugger PIN: 727-247-084
+2026-05-08 22:49:56,680 [INFO] ML models loaded successfully
+2026-05-08 22:50:11,039 [INFO] Analyzing file: test_clean.txt
+2026-05-08 22:50:11,085 [INFO] Analysis complete for 'test_clean.txt': locky=False, variant=clean, confidence=0.68, time=0.07s
+2026-05-08 22:50:11,086 [INFO] 127.0.0.1 - - [08/May/2026 22:50:11] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 22:50:11,244 [INFO] Analyzing file: test_encrypted.bin
+2026-05-08 22:50:11,287 [INFO] Analysis complete for 'test_encrypted.bin': locky=True, variant=locky-thor, confidence=0.57, time=0.04s
+2026-05-08 22:50:11,288 [INFO] 127.0.0.1 - - [08/May/2026 22:50:11] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 22:53:49,808 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-08 22:53:49,809 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-08 22:53:49,812 [INFO]  * Restarting with stat
+2026-05-08 22:53:49,864 [INFO] ML models loaded successfully
+2026-05-08 22:53:50,959 [WARNING]  * Debugger is active!
+2026-05-08 22:53:50,963 [INFO]  * Debugger PIN: 619-604-073
+2026-05-08 22:53:51,042 [INFO] ML models loaded successfully
+2026-05-08 22:54:03,604 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-08 22:54:03,610 [INFO] 127.0.0.1 - - [08/May/2026 22:54:03] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-05-08 22:54:03,857 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-08 22:54:03,859 [INFO] 127.0.0.1 - - [08/May/2026 22:54:03] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-05-08 22:54:03,929 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-08 22:54:03,932 [INFO] 127.0.0.1 - - [08/May/2026 22:54:03] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-05-08 22:54:39,622 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-08 22:54:39,622 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-08 22:54:39,625 [INFO]  * Restarting with stat
+2026-05-08 22:54:39,677 [INFO] ML models loaded successfully
+2026-05-08 22:54:40,800 [WARNING]  * Debugger is active!
+2026-05-08 22:54:40,805 [INFO]  * Debugger PIN: 619-604-073
+2026-05-08 22:54:40,877 [INFO] ML models loaded successfully
+2026-05-08 22:55:04,030 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-08 22:55:04,031 [INFO] 127.0.0.1 - - [08/May/2026 22:55:04] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-05-08 22:55:04,626 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-08 22:55:04,630 [INFO] 127.0.0.1 - - [08/May/2026 22:55:04] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-05-08 22:55:04,661 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-08 22:55:04,662 [INFO] 127.0.0.1 - - [08/May/2026 22:55:04] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-05-08 22:55:16,015 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-08 22:55:16,017 [INFO] 127.0.0.1 - - [08/May/2026 22:55:16] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-05-08 22:59:56,149 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-08 22:59:56,149 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-08 22:59:56,152 [INFO]  * Restarting with stat
+2026-05-08 22:59:56,204 [INFO] ML models loaded successfully
+2026-05-08 22:59:57,346 [WARNING]  * Debugger is active!
+2026-05-08 22:59:57,351 [INFO]  * Debugger PIN: 619-604-073
+2026-05-08 22:59:57,424 [INFO] ML models loaded successfully
+2026-05-08 23:00:09,945 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-08 23:00:09,947 [INFO] 127.0.0.1 - - [08/May/2026 23:00:09] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-05-08 23:01:29,877 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-08 23:01:30,215 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-08 23:01:30,215 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-08 23:01:30,332 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-08 23:01:30,618 [INFO]  * Restarting with stat
+2026-05-08 23:01:31,976 [WARNING]  * Debugger is active!
+2026-05-08 23:01:31,979 [INFO]  * Debugger PIN: 619-604-073
+2026-05-08 23:01:32,056 [INFO] ML models loaded successfully
+2026-05-08 23:01:35,232 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-08 23:01:35,386 [INFO]  * Restarting with stat
+2026-05-08 23:01:36,595 [WARNING]  * Debugger is active!
+2026-05-08 23:01:36,600 [INFO]  * Debugger PIN: 619-604-073
+2026-05-08 23:01:36,667 [INFO] ML models loaded successfully
+2026-05-08 23:02:17,792 [INFO] 127.0.0.1 - - [08/May/2026 23:02:17] "GET / HTTP/1.1" 200 -
+2026-05-08 23:02:18,054 [INFO] 127.0.0.1 - - [08/May/2026 23:02:18] "GET /api/health HTTP/1.1" 200 -
+2026-05-08 23:02:18,320 [INFO] 127.0.0.1 - - [08/May/2026 23:02:18] "GET /api/variants HTTP/1.1" 200 -
+2026-05-08 23:02:18,524 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\venv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\venv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\venv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\venv\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-08 23:02:18,529 [INFO] 127.0.0.1 - - [08/May/2026 23:02:18] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-05-08 23:03:02,149 [INFO] Analyzing file: backup_db.shit
+2026-05-08 23:03:02,229 [INFO] Analysis complete for 'backup_db.shit': locky=False, variant=clean, confidence=0.35, time=0.08s
+2026-05-08 23:03:02,230 [INFO] 127.0.0.1 - - [08/May/2026 23:03:02] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:03:48,780 [INFO] Analyzing file: config_pptx.zzzzz
+2026-05-08 23:03:48,864 [INFO] Analysis complete for 'config_pptx.zzzzz': locky=True, variant=locky-odin, confidence=0.77, time=0.09s
+2026-05-08 23:03:48,865 [INFO] 127.0.0.1 - - [08/May/2026 23:03:48] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:04:14,307 [INFO] Analyzing file: 0-Intro-DiscreteMath1.pdf
+2026-05-08 23:04:14,457 [INFO] Analysis complete for '0-Intro-DiscreteMath1.pdf': locky=False, variant=clean, confidence=1.00, time=0.15s
+2026-05-08 23:04:14,459 [INFO] 127.0.0.1 - - [08/May/2026 23:04:14] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:08:07,096 [INFO] Analyzing file: legal_doc_pdf.wncry
+2026-05-08 23:08:07,241 [INFO] Analysis complete for 'legal_doc_pdf.wncry': locky=True, variant=locky-thor, confidence=0.62, time=0.15s
+2026-05-08 23:08:07,243 [INFO] 127.0.0.1 - - [08/May/2026 23:08:07] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:08:29,845 [INFO] Analyzing file: backup_png.thor
+2026-05-08 23:08:29,916 [INFO] Analysis complete for 'backup_png.thor': locky=True, variant=locky-osiris, confidence=0.31, time=0.07s
+2026-05-08 23:08:29,916 [INFO] 127.0.0.1 - - [08/May/2026 23:08:29] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:08:36,456 [INFO] Analyzing file: backup_db.shit
+2026-05-08 23:08:36,536 [INFO] Analysis complete for 'backup_db.shit': locky=False, variant=clean, confidence=0.35, time=0.08s
+2026-05-08 23:08:36,537 [INFO] 127.0.0.1 - - [08/May/2026 23:08:36] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:08:46,504 [INFO] Analyzing file: backup_db.shit
+2026-05-08 23:08:46,569 [INFO] Analysis complete for 'backup_db.shit': locky=False, variant=clean, confidence=0.35, time=0.07s
+2026-05-08 23:08:46,570 [INFO] 127.0.0.1 - - [08/May/2026 23:08:46] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:09:01,933 [INFO] Analyzing file: legit_client_list_txt
+2026-05-08 23:09:02,040 [INFO] Analysis complete for 'legit_client_list_txt': locky=False, variant=clean, confidence=0.42, time=0.11s
+2026-05-08 23:09:02,041 [INFO] 127.0.0.1 - - [08/May/2026 23:09:02] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:09:17,443 [INFO] Analyzing file: legit_image_pdf
+2026-05-08 23:09:17,508 [INFO] Analysis complete for 'legit_image_pdf': locky=False, variant=clean, confidence=1.00, time=0.07s
+2026-05-08 23:09:17,509 [INFO] 127.0.0.1 - - [08/May/2026 23:09:17] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:09:32,801 [INFO] Analyzing file: photo_csv.osiris
+2026-05-08 23:09:32,894 [INFO] Analysis complete for 'photo_csv.osiris': locky=False, variant=clean, confidence=0.89, time=0.09s
+2026-05-08 23:09:32,895 [INFO] 127.0.0.1 - - [08/May/2026 23:09:32] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:11:26,783 [INFO] Analyzing file: BT OnTap.pdf
+2026-05-08 23:11:27,155 [INFO] Analysis complete for 'BT OnTap.pdf': locky=False, variant=clean, confidence=1.00, time=0.38s
+2026-05-08 23:11:27,156 [INFO] 127.0.0.1 - - [08/May/2026 23:11:27] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:13:41,715 [INFO] Analyzing file: backup_sql.encrypted
+2026-05-08 23:13:41,980 [INFO] Analysis complete for 'backup_sql.encrypted': locky=True, variant=locky-ermaid, confidence=0.32, time=0.27s
+2026-05-08 23:13:41,981 [INFO] 127.0.0.1 - - [08/May/2026 23:13:41] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:13:49,849 [INFO] Analyzing file: backup_xlsx.ykcol
+2026-05-08 23:13:49,977 [INFO] Analysis complete for 'backup_xlsx.ykcol': locky=True, variant=locky-zepto, confidence=0.52, time=0.13s
+2026-05-08 23:13:49,978 [INFO] 127.0.0.1 - - [08/May/2026 23:13:49] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:14:00,319 [INFO] Analyzing file: document_xml.cerber
+2026-05-08 23:14:00,458 [INFO] Analysis complete for 'document_xml.cerber': locky=True, variant=locky-odin, confidence=0.65, time=0.14s
+2026-05-08 23:14:00,459 [INFO] 127.0.0.1 - - [08/May/2026 23:14:00] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:14:09,984 [INFO] Analyzing file: legit_client_list_txt
+2026-05-08 23:14:10,086 [INFO] Analysis complete for 'legit_client_list_txt': locky=False, variant=clean, confidence=0.42, time=0.10s
+2026-05-08 23:14:10,087 [INFO] 127.0.0.1 - - [08/May/2026 23:14:10] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:15:27,068 [INFO] Analyzing file: legit_photo_db
+2026-05-08 23:15:27,176 [INFO] Analysis complete for 'legit_photo_db': locky=False, variant=clean, confidence=0.40, time=0.11s
+2026-05-08 23:15:27,176 [INFO] 127.0.0.1 - - [08/May/2026 23:15:27] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:15:33,987 [INFO] Analyzing file: legit_tax_file_csv
+2026-05-08 23:15:34,102 [INFO] Analysis complete for 'legit_tax_file_csv': locky=True, variant=locky-odin, confidence=0.52, time=0.12s
+2026-05-08 23:15:34,104 [INFO] 127.0.0.1 - - [08/May/2026 23:15:34] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:15:43,031 [INFO] Analyzing file: legit_keys_zip
+2026-05-08 23:15:43,126 [INFO] Analysis complete for 'legit_keys_zip': locky=False, variant=clean, confidence=1.00, time=0.10s
+2026-05-08 23:15:43,126 [INFO] 127.0.0.1 - - [08/May/2026 23:15:43] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:15:53,018 [INFO] Analyzing file: legit_tax_file_pdf
+2026-05-08 23:15:53,128 [INFO] Analysis complete for 'legit_tax_file_pdf': locky=False, variant=clean, confidence=1.00, time=0.11s
+2026-05-08 23:15:53,129 [INFO] 127.0.0.1 - - [08/May/2026 23:15:53] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:16:14,350 [INFO] Analyzing file: no_extension_encrypted
+2026-05-08 23:16:14,439 [INFO] Analysis complete for 'no_extension_encrypted': locky=True, variant=locky-zepto, confidence=0.87, time=0.09s
+2026-05-08 23:16:14,440 [INFO] 127.0.0.1 - - [08/May/2026 23:16:14] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:16:23,972 [INFO] Analyzing file: legit_tax_file_pdf
+2026-05-08 23:16:24,091 [INFO] Analysis complete for 'legit_tax_file_pdf': locky=False, variant=clean, confidence=1.00, time=0.12s
+2026-05-08 23:16:24,092 [INFO] 127.0.0.1 - - [08/May/2026 23:16:24] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:16:30,124 [INFO] Analyzing file: legit_tax_file_docx
+2026-05-08 23:16:30,220 [INFO] Analysis complete for 'legit_tax_file_docx': locky=False, variant=clean, confidence=1.00, time=0.10s
+2026-05-08 23:16:30,221 [INFO] 127.0.0.1 - - [08/May/2026 23:16:30] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:16:34,706 [INFO] Analyzing file: legit_tax_file_csv
+2026-05-08 23:16:34,819 [INFO] Analysis complete for 'legit_tax_file_csv': locky=True, variant=locky-odin, confidence=0.52, time=0.11s
+2026-05-08 23:16:34,820 [INFO] 127.0.0.1 - - [08/May/2026 23:16:34] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:16:42,868 [INFO] Analyzing file: legit_spreadsheet_zip
+2026-05-08 23:16:43,005 [INFO] Analysis complete for 'legit_spreadsheet_zip': locky=False, variant=clean, confidence=1.00, time=0.14s
+2026-05-08 23:16:43,006 [INFO] 127.0.0.1 - - [08/May/2026 23:16:43] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:16:47,905 [INFO] Analyzing file: legit_spreadsheet_png
+2026-05-08 23:16:47,972 [INFO] Analysis complete for 'legit_spreadsheet_png': locky=False, variant=clean, confidence=1.00, time=0.07s
+2026-05-08 23:16:47,973 [INFO] 127.0.0.1 - - [08/May/2026 23:16:47] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:16:53,967 [INFO] Analyzing file: legit_source_code_sql
+2026-05-08 23:16:54,069 [INFO] Analysis complete for 'legit_source_code_sql': locky=False, variant=clean, confidence=0.42, time=0.10s
+2026-05-08 23:16:54,070 [INFO] 127.0.0.1 - - [08/May/2026 23:16:54] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:17:02,120 [INFO] Analyzing file: legit_secrets_xml
+2026-05-08 23:17:02,234 [INFO] Analysis complete for 'legit_secrets_xml': locky=False, variant=clean, confidence=0.39, time=0.12s
+2026-05-08 23:17:02,235 [INFO] 127.0.0.1 - - [08/May/2026 23:17:02] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:17:09,413 [INFO] Analyzing file: legit_secrets_jpg
+2026-05-08 23:17:09,537 [INFO] Analysis complete for 'legit_secrets_jpg': locky=False, variant=clean, confidence=1.00, time=0.13s
+2026-05-08 23:17:09,538 [INFO] 127.0.0.1 - - [08/May/2026 23:17:09] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:17:15,341 [INFO] Analyzing file: legit_secrets_db
+2026-05-08 23:17:15,461 [INFO] Analysis complete for 'legit_secrets_db': locky=False, variant=clean, confidence=0.42, time=0.12s
+2026-05-08 23:17:15,461 [INFO] 127.0.0.1 - - [08/May/2026 23:17:15] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:17:21,408 [INFO] Analyzing file: legit_sales_data_txt
+2026-05-08 23:17:21,486 [INFO] Analysis complete for 'legit_sales_data_txt': locky=True, variant=locky-odin, confidence=0.46, time=0.08s
+2026-05-08 23:17:21,487 [INFO] 127.0.0.1 - - [08/May/2026 23:17:21] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:17:36,029 [INFO] Analyzing file: legit_report_q4_xlsx
+2026-05-08 23:17:36,097 [INFO] Analysis complete for 'legit_report_q4_xlsx': locky=False, variant=clean, confidence=1.00, time=0.07s
+2026-05-08 23:17:36,098 [INFO] 127.0.0.1 - - [08/May/2026 23:17:36] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:17:42,715 [INFO] Analyzing file: legit_project_plan_json
+2026-05-08 23:17:42,800 [INFO] Analysis complete for 'legit_project_plan_json': locky=True, variant=locky-odin, confidence=0.46, time=0.09s
+2026-05-08 23:17:42,801 [INFO] 127.0.0.1 - - [08/May/2026 23:17:42] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:17:54,424 [INFO] Analyzing file: legit_photo_db
+2026-05-08 23:17:54,495 [INFO] Analysis complete for 'legit_photo_db': locky=False, variant=clean, confidence=0.40, time=0.07s
+2026-05-08 23:17:54,496 [INFO] 127.0.0.1 - - [08/May/2026 23:17:54] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:18:02,023 [INFO] Analyzing file: legit_legal_doc_sql
+2026-05-08 23:18:02,118 [INFO] Analysis complete for 'legit_legal_doc_sql': locky=False, variant=clean, confidence=0.74, time=0.10s
+2026-05-08 23:18:02,120 [INFO] 127.0.0.1 - - [08/May/2026 23:18:02] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:18:07,498 [INFO] Analyzing file: legit_legal_doc_html
+2026-05-08 23:18:07,610 [INFO] Analysis complete for 'legit_legal_doc_html': locky=False, variant=clean, confidence=1.00, time=0.11s
+2026-05-08 23:18:07,611 [INFO] 127.0.0.1 - - [08/May/2026 23:18:07] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:18:13,248 [INFO] Analyzing file: legit_keys_zip
+2026-05-08 23:18:13,314 [INFO] Analysis complete for 'legit_keys_zip': locky=False, variant=clean, confidence=1.00, time=0.07s
+2026-05-08 23:18:13,315 [INFO] 127.0.0.1 - - [08/May/2026 23:18:13] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:18:28,055 [INFO] Analyzing file: legit_image_pptx
+2026-05-08 23:18:28,156 [INFO] Analysis complete for 'legit_image_pptx': locky=False, variant=clean, confidence=1.00, time=0.10s
+2026-05-08 23:18:28,157 [INFO] 127.0.0.1 - - [08/May/2026 23:18:28] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:18:32,814 [INFO] Analyzing file: legit_document_html
+2026-05-08 23:18:32,886 [INFO] Analysis complete for 'legit_document_html': locky=False, variant=clean, confidence=1.00, time=0.07s
+2026-05-08 23:18:32,887 [INFO] 127.0.0.1 - - [08/May/2026 23:18:32] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:18:37,683 [INFO] Analyzing file: legit_database_png
+2026-05-08 23:18:37,791 [INFO] Analysis complete for 'legit_database_png': locky=False, variant=clean, confidence=1.00, time=0.11s
+2026-05-08 23:18:37,792 [INFO] 127.0.0.1 - - [08/May/2026 23:18:37] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:18:42,748 [INFO] Analyzing file: legit_database_json
+2026-05-08 23:18:42,898 [INFO] Analysis complete for 'legit_database_json': locky=True, variant=locky-odin, confidence=0.51, time=0.15s
+2026-05-08 23:18:42,900 [INFO] 127.0.0.1 - - [08/May/2026 23:18:42] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:18:50,229 [INFO] Analyzing file: legit_config_jpg
+2026-05-08 23:18:50,301 [INFO] Analysis complete for 'legit_config_jpg': locky=False, variant=clean, confidence=1.00, time=0.07s
+2026-05-08 23:18:50,302 [INFO] 127.0.0.1 - - [08/May/2026 23:18:50] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:18:55,057 [INFO] Analyzing file: legit_client_list_txt
+2026-05-08 23:18:55,163 [INFO] Analysis complete for 'legit_client_list_txt': locky=False, variant=clean, confidence=0.42, time=0.11s
+2026-05-08 23:18:55,165 [INFO] 127.0.0.1 - - [08/May/2026 23:18:55] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-08 23:18:59,587 [INFO] Analyzing file: backup_db.shit
+2026-05-08 23:18:59,650 [INFO] Analysis complete for 'backup_db.shit': locky=False, variant=clean, confidence=0.35, time=0.06s
+2026-05-08 23:18:59,651 [INFO] 127.0.0.1 - - [08/May/2026 23:18:59] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 00:04:14,458 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-09 00:04:14,459 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-09 00:04:14,463 [INFO]  * Restarting with stat
+2026-05-09 00:04:14,507 [INFO] ML models loaded successfully
+2026-05-09 00:04:15,830 [WARNING]  * Debugger is active!
+2026-05-09 00:04:15,835 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:04:15,901 [INFO] ML models loaded successfully
+2026-05-09 00:04:19,345 [INFO] 127.0.0.1 - - [09/May/2026 00:04:19] "GET / HTTP/1.1" 200 -
+2026-05-09 00:04:19,370 [INFO] 127.0.0.1 - - [09/May/2026 00:04:19] "GET /api/health HTTP/1.1" 200 -
+2026-05-09 00:04:19,573 [INFO] 127.0.0.1 - - [09/May/2026 00:04:19] "GET /api/variants HTTP/1.1" 200 -
+2026-05-09 00:04:19,743 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-09 00:04:19,747 [INFO] 127.0.0.1 - - [09/May/2026 00:04:19] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-05-09 00:04:24,196 [INFO] Analyzing file: backup_sql.encrypted
+2026-05-09 00:04:24,473 [INFO] Analysis complete for 'backup_sql.encrypted': locky=True, variant=locky-ermaid, confidence=0.32, time=0.28s
+2026-05-09 00:04:24,475 [INFO] 127.0.0.1 - - [09/May/2026 00:04:24] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 00:04:36,702 [INFO] Analyzing file: backup_db.shit
+2026-05-09 00:04:36,767 [INFO] Analysis complete for 'backup_db.shit': locky=False, variant=clean, confidence=0.35, time=0.07s
+2026-05-09 00:04:36,768 [INFO] 127.0.0.1 - - [09/May/2026 00:04:36] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 00:19:17,593 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\dataset_generator.py', reloading
+2026-05-09 00:19:17,801 [INFO]  * Restarting with stat
+2026-05-09 00:19:19,343 [WARNING]  * Debugger is active!
+2026-05-09 00:19:19,354 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:19:19,411 [INFO] ML models loaded successfully
+2026-05-09 00:19:35,465 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\dataset_generator.py', reloading
+2026-05-09 00:19:35,705 [INFO]  * Restarting with stat
+2026-05-09 00:19:37,227 [WARNING]  * Debugger is active!
+2026-05-09 00:19:37,232 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:19:37,297 [INFO] ML models loaded successfully
+2026-05-09 00:19:48,314 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\dataset_generator.py', reloading
+2026-05-09 00:19:48,511 [INFO]  * Restarting with stat
+2026-05-09 00:19:49,935 [WARNING]  * Debugger is active!
+2026-05-09 00:19:49,942 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:19:50,012 [INFO] ML models loaded successfully
+2026-05-09 00:20:36,205 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\__init__.py', reloading
+2026-05-09 00:20:36,413 [INFO]  * Restarting with stat
+2026-05-09 00:20:37,953 [WARNING]  * Debugger is active!
+2026-05-09 00:20:37,957 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:20:38,022 [INFO] ML models loaded successfully
+2026-05-09 00:20:42,009 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-09 00:20:42,210 [INFO]  * Restarting with stat
+2026-05-09 00:20:43,654 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:20:43,692 [WARNING]  * Debugger is active!
+2026-05-09 00:20:43,695 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:20:43,859 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:20:43,859 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:20:43,859 [INFO] ML models loaded successfully
+2026-05-09 00:21:07,866 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-09 00:21:08,073 [INFO]  * Restarting with stat
+2026-05-09 00:21:09,538 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:21:09,573 [WARNING]  * Debugger is active!
+2026-05-09 00:21:09,576 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:21:09,739 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:21:09,739 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:21:09,739 [INFO] ML models loaded successfully
+2026-05-09 00:21:18,647 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-09 00:21:18,863 [INFO]  * Restarting with stat
+2026-05-09 00:21:20,331 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:21:20,375 [WARNING]  * Debugger is active!
+2026-05-09 00:21:20,378 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:21:20,539 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:21:20,539 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:21:20,539 [INFO] ML models loaded successfully
+2026-05-09 00:39:44,267 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:39:44,327 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-09 00:39:44,327 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-09 00:39:44,330 [INFO]  * Restarting with stat
+2026-05-09 00:39:44,482 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:39:44,483 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:39:44,483 [INFO] ML models loaded successfully
+2026-05-09 00:39:45,723 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:39:45,764 [WARNING]  * Debugger is active!
+2026-05-09 00:39:45,768 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:39:45,932 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:39:45,933 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:39:45,933 [INFO] ML models loaded successfully
+2026-05-09 00:40:27,923 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:40:27,986 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-09 00:40:27,987 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-09 00:40:27,989 [INFO]  * Restarting with stat
+2026-05-09 00:40:28,131 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:40:28,132 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:40:28,132 [INFO] ML models loaded successfully
+2026-05-09 00:40:29,564 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:40:29,596 [WARNING]  * Debugger is active!
+2026-05-09 00:40:29,600 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:40:29,771 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:40:29,771 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:40:29,771 [INFO] ML models loaded successfully
+2026-05-09 00:48:51,105 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:48:51,173 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-09 00:48:51,174 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-09 00:48:51,176 [INFO]  * Restarting with stat
+2026-05-09 00:48:51,315 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:48:51,316 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:48:51,316 [INFO] ML models loaded successfully
+2026-05-09 00:48:52,548 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:48:52,599 [WARNING]  * Debugger is active!
+2026-05-09 00:48:52,602 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:48:52,752 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:48:52,753 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:48:52,753 [INFO] ML models loaded successfully
+2026-05-09 00:52:28,682 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-09 00:52:28,922 [INFO]  * Restarting with stat
+2026-05-09 00:52:30,424 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:52:30,471 [WARNING]  * Debugger is active!
+2026-05-09 00:52:30,476 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:52:30,630 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:52:30,631 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:52:30,631 [INFO] ML models loaded successfully
+2026-05-09 00:52:35,533 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-09 00:52:35,773 [INFO]  * Restarting with stat
+2026-05-09 00:52:37,223 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:52:37,263 [WARNING]  * Debugger is active!
+2026-05-09 00:52:37,266 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:52:37,519 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:52:37,519 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:52:37,519 [INFO] ML models loaded successfully
+2026-05-09 00:52:42,321 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-09 00:52:42,519 [INFO]  * Restarting with stat
+2026-05-09 00:52:43,983 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:52:44,025 [WARNING]  * Debugger is active!
+2026-05-09 00:52:44,029 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:52:44,190 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:52:44,191 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:52:44,191 [INFO] ML models loaded successfully
+2026-05-09 00:53:05,145 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\locky_signatures.py', reloading
+2026-05-09 00:53:05,365 [INFO]  * Restarting with stat
+2026-05-09 00:53:06,845 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:53:06,883 [WARNING]  * Debugger is active!
+2026-05-09 00:53:06,887 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:53:07,050 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:53:07,050 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:53:07,050 [INFO] ML models loaded successfully
+2026-05-09 00:53:13,951 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\locky_signatures.py', reloading
+2026-05-09 00:53:14,164 [INFO]  * Restarting with stat
+2026-05-09 00:53:15,603 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:53:15,640 [WARNING]  * Debugger is active!
+2026-05-09 00:53:15,645 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:53:15,809 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:53:15,809 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:53:15,810 [INFO] ML models loaded successfully
+2026-05-09 00:55:56,532 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-09 00:55:56,752 [INFO]  * Restarting with stat
+2026-05-09 00:55:58,392 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:55:58,425 [WARNING]  * Debugger is active!
+2026-05-09 00:55:58,429 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:55:58,591 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:55:58,592 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:55:58,592 [INFO] ML models loaded successfully
+2026-05-09 00:56:02,473 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-09 00:56:02,714 [INFO]  * Restarting with stat
+2026-05-09 00:56:04,163 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:56:04,198 [WARNING]  * Debugger is active!
+2026-05-09 00:56:04,201 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:56:04,370 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:56:04,370 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:56:04,371 [INFO] ML models loaded successfully
+2026-05-09 00:59:33,342 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-09 00:59:33,694 [INFO]  * Restarting with stat
+2026-05-09 00:59:35,265 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:59:35,303 [WARNING]  * Debugger is active!
+2026-05-09 00:59:35,306 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:59:35,499 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:59:35,500 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:59:35,500 [INFO] ML models loaded successfully
+2026-05-09 00:59:41,368 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-09 00:59:41,579 [INFO]  * Restarting with stat
+2026-05-09 00:59:43,591 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:59:43,659 [WARNING]  * Debugger is active!
+2026-05-09 00:59:43,665 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:59:43,866 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:59:43,867 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:59:43,867 [INFO] ML models loaded successfully
+2026-05-09 00:59:56,794 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-09 00:59:57,050 [INFO]  * Restarting with stat
+2026-05-09 00:59:58,853 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 00:59:58,938 [WARNING]  * Debugger is active!
+2026-05-09 00:59:58,946 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 00:59:59,114 [INFO] Hybrid engine: ML models loaded
+2026-05-09 00:59:59,114 [INFO] Hybrid engine: YARA available = False
+2026-05-09 00:59:59,114 [INFO] ML models loaded successfully
+2026-05-09 01:02:07,752 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\dataset_generator.py', reloading
+2026-05-09 01:02:08,006 [INFO]  * Restarting with stat
+2026-05-09 01:02:10,426 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:02:10,518 [WARNING]  * Debugger is active!
+2026-05-09 01:02:10,521 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:02:10,669 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:02:10,669 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:02:10,669 [INFO] ML models loaded successfully
+2026-05-09 01:02:16,576 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\dataset_generator.py', reloading
+2026-05-09 01:02:16,824 [INFO]  * Restarting with stat
+2026-05-09 01:02:18,820 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:02:18,907 [WARNING]  * Debugger is active!
+2026-05-09 01:02:18,912 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:02:19,100 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:02:19,100 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:02:19,100 [INFO] ML models loaded successfully
+2026-05-09 01:02:29,018 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\dataset_generator.py', reloading
+2026-05-09 01:02:29,385 [INFO]  * Restarting with stat
+2026-05-09 01:02:31,355 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:02:31,417 [WARNING]  * Debugger is active!
+2026-05-09 01:02:31,421 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:02:31,645 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:02:31,645 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:02:31,645 [INFO] ML models loaded successfully
+2026-05-09 01:02:42,542 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\dataset_generator.py', reloading
+2026-05-09 01:02:42,822 [INFO]  * Restarting with stat
+2026-05-09 01:02:44,776 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:02:44,855 [WARNING]  * Debugger is active!
+2026-05-09 01:02:44,862 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:02:45,028 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:02:45,028 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:02:45,028 [INFO] ML models loaded successfully
+2026-05-09 01:04:35,557 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\dataset_generator.py', reloading
+2026-05-09 01:04:35,878 [INFO]  * Restarting with stat
+2026-05-09 01:04:37,991 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:04:38,066 [WARNING]  * Debugger is active!
+2026-05-09 01:04:38,069 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:04:38,258 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:04:38,259 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:04:38,259 [INFO] ML models loaded successfully
+2026-05-09 01:04:58,234 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\dataset_generator.py', reloading
+2026-05-09 01:04:58,479 [INFO]  * Restarting with stat
+2026-05-09 01:05:00,561 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:05:00,659 [WARNING]  * Debugger is active!
+2026-05-09 01:05:00,663 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:05:00,826 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:05:00,827 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:05:00,827 [INFO] ML models loaded successfully
+2026-05-09 01:08:00,662 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\dataset_generator.py', reloading
+2026-05-09 01:08:00,967 [INFO]  * Restarting with stat
+2026-05-09 01:08:03,155 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:08:03,221 [WARNING]  * Debugger is active!
+2026-05-09 01:08:03,227 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:08:03,508 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:08:03,508 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:08:03,509 [INFO] ML models loaded successfully
+2026-05-09 01:08:53,619 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\dataset_generator.py', reloading
+2026-05-09 01:08:53,953 [INFO]  * Restarting with stat
+2026-05-09 01:08:56,179 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:08:56,248 [WARNING]  * Debugger is active!
+2026-05-09 01:08:56,253 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:08:56,523 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:08:56,524 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:08:56,525 [INFO] ML models loaded successfully
+2026-05-09 01:09:02,344 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\dataset_generator.py', reloading
+2026-05-09 01:09:02,642 [INFO]  * Restarting with stat
+2026-05-09 01:09:04,583 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:09:04,620 [WARNING]  * Debugger is active!
+2026-05-09 01:09:04,626 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:09:04,908 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:09:04,908 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:09:04,909 [INFO] ML models loaded successfully
+2026-05-09 01:14:57,066 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-09 01:14:57,323 [INFO]  * Restarting with stat
+2026-05-09 01:14:59,672 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:14:59,716 [WARNING]  * Debugger is active!
+2026-05-09 01:14:59,722 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:15:00,003 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:15:00,005 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:15:00,005 [INFO] ML models loaded successfully
+2026-05-09 01:15:06,822 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-09 01:15:07,081 [INFO]  * Restarting with stat
+2026-05-09 01:15:09,129 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:15:09,196 [WARNING]  * Debugger is active!
+2026-05-09 01:15:09,202 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:15:09,629 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:15:09,629 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:15:09,630 [INFO] ML models loaded successfully
+2026-05-09 01:15:14,272 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-09 01:15:14,533 [INFO]  * Restarting with stat
+2026-05-09 01:15:16,475 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:15:16,561 [WARNING]  * Debugger is active!
+2026-05-09 01:15:16,568 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:15:16,849 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:15:16,849 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:15:16,849 [INFO] ML models loaded successfully
+2026-05-09 01:15:30,704 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-09 01:15:30,951 [INFO]  * Restarting with stat
+2026-05-09 01:15:32,872 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:15:32,947 [WARNING]  * Debugger is active!
+2026-05-09 01:15:32,953 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:15:33,215 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:15:33,215 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:15:33,215 [INFO] ML models loaded successfully
+2026-05-09 01:15:58,133 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\ml_engine.py', reloading
+2026-05-09 01:15:58,386 [INFO]  * Restarting with stat
+2026-05-09 01:16:00,350 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 01:16:00,415 [WARNING]  * Debugger is active!
+2026-05-09 01:16:00,418 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 01:16:00,687 [INFO] Hybrid engine: ML models loaded
+2026-05-09 01:16:00,688 [INFO] Hybrid engine: YARA available = False
+2026-05-09 01:16:00,688 [INFO] ML models loaded successfully
+2026-05-09 01:21:16,426 [INFO] 127.0.0.1 - - [09/May/2026 01:21:16] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-09 01:21:16,460 [INFO] 127.0.0.1 - - [09/May/2026 01:21:16] "GET /api/health HTTP/1.1" 200 -
+2026-05-09 01:21:16,646 [INFO] 127.0.0.1 - - [09/May/2026 01:21:16] "GET /api/variants HTTP/1.1" 200 -
+2026-05-09 01:21:16,878 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-09 01:21:16,883 [INFO] 127.0.0.1 - - [09/May/2026 01:21:16] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-05-09 01:21:28,581 [INFO] Analyzing file: backup_db.shit
+2026-05-09 01:21:28,668 [INFO] Analysis complete for 'backup_db.shit': locky=True, variant=locky-zepto, confidence=0.25, time=0.09s
+2026-05-09 01:21:28,670 [INFO] 127.0.0.1 - - [09/May/2026 01:21:28] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 01:21:58,293 [INFO] Analyzing file: backup_zip.cerber
+2026-05-09 01:21:58,500 [INFO] Analysis complete for 'backup_zip.cerber': locky=True, variant=locky-odin, confidence=0.43, time=0.21s
+2026-05-09 01:21:58,501 [INFO] 127.0.0.1 - - [09/May/2026 01:21:58] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 01:22:07,404 [INFO] Analyzing file: legit_client_list_txt
+2026-05-09 01:22:07,521 [INFO] Analysis complete for 'legit_client_list_txt': locky=False, variant=clean, confidence=0.50, time=0.12s
+2026-05-09 01:22:07,522 [INFO] 127.0.0.1 - - [09/May/2026 01:22:07] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 01:22:21,262 [INFO] Analyzing file: 0-Intro-DiscreteMath1.pdf
+2026-05-09 01:22:21,425 [INFO] Analysis complete for '0-Intro-DiscreteMath1.pdf': locky=False, variant=clean, confidence=1.00, time=0.17s
+2026-05-09 01:22:21,426 [INFO] 127.0.0.1 - - [09/May/2026 01:22:21] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 01:22:33,834 [INFO] Analyzing file: budget_xlsx.zepto
+2026-05-09 01:22:33,966 [INFO] Analysis complete for 'budget_xlsx.zepto': locky=False, variant=clean, confidence=0.34, time=0.13s
+2026-05-09 01:22:33,967 [INFO] 127.0.0.1 - - [09/May/2026 01:22:33] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 01:22:44,991 [INFO] Analyzing file: budget_xlsx.zepto
+2026-05-09 01:22:45,122 [INFO] Analysis complete for 'budget_xlsx.zepto': locky=False, variant=clean, confidence=0.34, time=0.13s
+2026-05-09 01:22:45,124 [INFO] 127.0.0.1 - - [09/May/2026 01:22:45] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 01:22:53,450 [INFO] Analyzing file: client_list_html.zepto
+2026-05-09 01:22:53,576 [INFO] Analysis complete for 'client_list_html.zepto': locky=False, variant=clean, confidence=0.35, time=0.13s
+2026-05-09 01:22:53,577 [INFO] 127.0.0.1 - - [09/May/2026 01:22:53] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 01:23:19,286 [INFO] Analyzing file: backup_png.thor
+2026-05-09 01:23:19,369 [INFO] Analysis complete for 'backup_png.thor': locky=True, variant=locky-classic, confidence=0.56, time=0.08s
+2026-05-09 01:23:19,370 [INFO] 127.0.0.1 - - [09/May/2026 01:23:19] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 01:23:28,598 [INFO] Analyzing file: legit_secrets_xml
+2026-05-09 01:23:28,722 [INFO] Analysis complete for 'legit_secrets_xml': locky=False, variant=clean, confidence=0.94, time=0.13s
+2026-05-09 01:23:28,723 [INFO] 127.0.0.1 - - [09/May/2026 01:23:28] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 01:23:37,955 [INFO] Analyzing file: tax_file_pdf.zepto
+2026-05-09 01:23:38,046 [INFO] Analysis complete for 'tax_file_pdf.zepto': locky=True, variant=locky-classic, confidence=0.35, time=0.09s
+2026-05-09 01:23:38,046 [INFO] 127.0.0.1 - - [09/May/2026 01:23:38] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 01:23:54,192 [INFO] Analyzing file: config_html.tttt
+2026-05-09 01:23:54,414 [INFO] Analysis complete for 'config_html.tttt': locky=True, variant=locky-odin, confidence=0.34, time=0.23s
+2026-05-09 01:23:54,415 [INFO] 127.0.0.1 - - [09/May/2026 01:23:54] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 01:24:16,801 [INFO] Analyzing file: budget_png.shit
+2026-05-09 01:24:16,924 [INFO] Analysis complete for 'budget_png.shit': locky=True, variant=locky-odin, confidence=0.28, time=0.12s
+2026-05-09 01:24:16,925 [INFO] 127.0.0.1 - - [09/May/2026 01:24:16] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 09:46:08,071 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 09:46:08,178 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.109:5000
+2026-05-09 09:46:08,179 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-09 09:46:08,183 [INFO]  * Restarting with stat
+2026-05-09 09:46:08,558 [INFO] Hybrid engine: ML models loaded
+2026-05-09 09:46:08,558 [INFO] Hybrid engine: YARA available = False
+2026-05-09 09:46:08,559 [INFO] ML models loaded successfully
+2026-05-09 09:46:10,088 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 09:46:10,155 [WARNING]  * Debugger is active!
+2026-05-09 09:46:10,161 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 09:46:10,496 [INFO] Hybrid engine: ML models loaded
+2026-05-09 09:46:10,496 [INFO] Hybrid engine: YARA available = False
+2026-05-09 09:46:10,497 [INFO] ML models loaded successfully
+2026-05-09 09:46:28,133 [INFO] 127.0.0.1 - - [09/May/2026 09:46:28] "GET / HTTP/1.1" 200 -
+2026-05-09 09:46:28,425 [INFO] 127.0.0.1 - - [09/May/2026 09:46:28] "GET /api/health HTTP/1.1" 200 -
+2026-05-09 09:46:28,427 [INFO] 127.0.0.1 - - [09/May/2026 09:46:28] "GET /api/variants HTTP/1.1" 200 -
+2026-05-09 09:46:29,092 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-09 09:46:29,102 [INFO] 127.0.0.1 - - [09/May/2026 09:46:29] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-05-09 09:46:46,585 [INFO] Analyzing file: config_pdf.petya
+2026-05-09 09:46:46,932 [INFO] Analysis complete for 'config_pdf.petya': locky=True, variant=unknown-ransomware, confidence=0.22, time=0.35s
+2026-05-09 09:46:46,934 [INFO] 127.0.0.1 - - [09/May/2026 09:46:46] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 09:47:11,517 [INFO] Analyzing file: config_pptx.osiris
+2026-05-09 09:47:11,765 [INFO] Analysis complete for 'config_pptx.osiris': locky=False, variant=clean, confidence=0.60, time=0.25s
+2026-05-09 09:47:11,767 [INFO] 127.0.0.1 - - [09/May/2026 09:47:11] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 09:47:23,777 [INFO] Analyzing file: backup_xlsx.ykcol
+2026-05-09 09:47:24,123 [INFO] Analysis complete for 'backup_xlsx.ykcol': locky=True, variant=locky-odin, confidence=0.39, time=0.35s
+2026-05-09 09:47:24,125 [INFO] 127.0.0.1 - - [09/May/2026 09:47:24] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 09:51:36,378 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\locky_signatures.py', reloading
+2026-05-09 09:51:36,832 [INFO]  * Restarting with stat
+2026-05-09 18:21:51,448 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 18:21:51,570 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.4:5000
+2026-05-09 18:21:51,571 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-09 18:21:51,573 [INFO]  * Restarting with stat
+2026-05-09 18:21:51,929 [INFO] Hybrid engine: ML models loaded
+2026-05-09 18:21:51,929 [INFO] Hybrid engine: YARA available = False
+2026-05-09 18:21:51,929 [INFO] ML models loaded successfully
+2026-05-09 18:21:53,350 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 18:21:53,417 [WARNING]  * Debugger is active!
+2026-05-09 18:21:53,425 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 18:21:53,779 [INFO] Hybrid engine: ML models loaded
+2026-05-09 18:21:53,779 [INFO] Hybrid engine: YARA available = False
+2026-05-09 18:21:53,779 [INFO] ML models loaded successfully
+2026-05-09 18:22:03,482 [INFO] 127.0.0.1 - - [09/May/2026 18:22:03] "GET / HTTP/1.1" 200 -
+2026-05-09 18:22:03,614 [INFO] 127.0.0.1 - - [09/May/2026 18:22:03] "GET /api/health HTTP/1.1" 200 -
+2026-05-09 18:22:03,814 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\backend\app.py", line 196, in list_variants
+    "rsa_key_size": v.rsa_key_size,
+                    ^^^^^^^^^^^^^^
+AttributeError: 'RansomwareVariant' object has no attribute 'rsa_key_size'
+2026-05-09 18:22:03,817 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-09 18:22:03,822 [INFO] 127.0.0.1 - - [09/May/2026 18:22:03] "[35m[1mGET /api/variants HTTP/1.1[0m" 500 -
+2026-05-09 18:22:03,829 [INFO] 127.0.0.1 - - [09/May/2026 18:22:03] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-05-09 18:22:26,499 [INFO] Analyzing file: backup_png.thor
+2026-05-09 18:22:26,718 [INFO] Analysis complete for 'backup_png.thor': locky=True, variant=locky-thor, confidence=0.90, time=0.22s
+2026-05-09 18:22:26,720 [INFO] 127.0.0.1 - - [09/May/2026 18:22:26] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 18:22:35,179 [INFO] Analyzing file: document_html.osiris
+2026-05-09 18:22:35,629 [INFO] Analysis complete for 'document_html.osiris': locky=True, variant=locky-osiris, confidence=0.55, time=0.45s
+2026-05-09 18:22:35,630 [INFO] 127.0.0.1 - - [09/May/2026 18:22:35] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 18:25:13,726 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\models\\__init__.py', reloading
+2026-05-09 18:25:14,023 [INFO]  * Restarting with stat
+2026-05-09 18:48:26,360 [INFO] Database tables created/verified
+2026-05-09 18:48:26,361 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 18:48:26,474 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.4:5000
+2026-05-09 18:48:26,475 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-09 18:48:26,476 [INFO]  * Restarting with stat
+2026-05-09 18:48:26,789 [INFO] Hybrid engine: ML models loaded
+2026-05-09 18:48:26,789 [INFO] Hybrid engine: YARA available = False
+2026-05-09 18:48:26,789 [INFO] ML models loaded successfully
+2026-05-09 18:48:28,366 [INFO] Database tables created/verified
+2026-05-09 18:48:28,367 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 18:48:28,431 [WARNING]  * Debugger is active!
+2026-05-09 18:48:28,437 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 18:48:28,761 [INFO] Hybrid engine: ML models loaded
+2026-05-09 18:48:28,761 [INFO] Hybrid engine: YARA available = False
+2026-05-09 18:48:28,761 [INFO] ML models loaded successfully
+2026-05-09 18:48:51,886 [INFO] Database tables created/verified
+2026-05-09 18:48:51,887 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 18:48:52,006 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.4:5000
+2026-05-09 18:48:52,007 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-09 18:48:52,009 [INFO]  * Restarting with stat
+2026-05-09 18:48:52,347 [INFO] Hybrid engine: ML models loaded
+2026-05-09 18:48:52,347 [INFO] Hybrid engine: YARA available = False
+2026-05-09 18:48:52,347 [INFO] ML models loaded successfully
+2026-05-09 18:48:54,137 [INFO] Database tables created/verified
+2026-05-09 18:48:54,139 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 18:48:54,256 [WARNING]  * Debugger is active!
+2026-05-09 18:48:54,262 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 18:48:54,628 [INFO] Hybrid engine: ML models loaded
+2026-05-09 18:48:54,628 [INFO] Hybrid engine: YARA available = False
+2026-05-09 18:48:54,628 [INFO] ML models loaded successfully
+2026-05-09 18:49:11,917 [INFO] 127.0.0.1 - - [09/May/2026 18:49:11] "GET / HTTP/1.1" 200 -
+2026-05-09 18:49:12,038 [INFO] 127.0.0.1 - - [09/May/2026 18:49:12] "GET /api/health HTTP/1.1" 200 -
+2026-05-09 18:49:12,110 [INFO] 127.0.0.1 - - [09/May/2026 18:49:12] "GET /api/variants HTTP/1.1" 200 -
+2026-05-09 18:49:12,433 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-09 18:49:12,436 [INFO] 127.0.0.1 - - [09/May/2026 18:49:12] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-05-09 18:49:21,520 [INFO] 127.0.0.1 - - [09/May/2026 18:49:21] "[31m[1mGET /api/history?page=1&per_page=15 HTTP/1.1[0m" 401 -
+2026-05-09 18:49:21,829 [INFO] 127.0.0.1 - - [09/May/2026 18:49:21] "[31m[1mGET /api/history/stats HTTP/1.1[0m" 401 -
+2026-05-09 18:49:35,656 [INFO] 127.0.0.1 - - [09/May/2026 18:49:35] "[31m[1mPOST /api/analyze HTTP/1.1[0m" 401 -
+2026-05-09 18:49:41,914 [INFO] 127.0.0.1 - - [09/May/2026 18:49:41] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-09 18:49:42,248 [INFO] 127.0.0.1 - - [09/May/2026 18:49:42] "GET /api/health HTTP/1.1" 200 -
+2026-05-09 18:49:42,280 [INFO] 127.0.0.1 - - [09/May/2026 18:49:42] "GET /api/variants HTTP/1.1" 200 -
+2026-05-09 18:49:42,312 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-09 18:49:42,316 [INFO] 127.0.0.1 - - [09/May/2026 18:49:42] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-05-09 18:49:43,478 [INFO] 127.0.0.1 - - [09/May/2026 18:49:43] "[36mGET / HTTP/1.1[0m" 304 -
+2026-05-09 18:49:43,502 [INFO] 127.0.0.1 - - [09/May/2026 18:49:43] "GET /api/health HTTP/1.1" 200 -
+2026-05-09 18:49:43,741 [INFO] 127.0.0.1 - - [09/May/2026 18:49:43] "GET /api/variants HTTP/1.1" 200 -
+2026-05-09 18:49:43,817 [ERROR] Unhandled exception
+Traceback (most recent call last):
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\Congngheso.vn\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-05-09 18:49:43,820 [INFO] 127.0.0.1 - - [09/May/2026 18:49:43] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2026-05-09 18:50:55,632 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-09 18:50:55,898 [INFO]  * Restarting with stat
+2026-05-09 18:50:56,255 [INFO]  * Detected change in 'D:\\PTIT\\BTL MMHCS\\ai_ransomware\\backend\\app.py', reloading
+2026-05-09 18:50:56,666 [INFO]  * Restarting with stat
+2026-05-09 18:50:58,558 [INFO] Database tables created/verified
+2026-05-09 18:50:58,559 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 18:50:58,635 [WARNING]  * Debugger is active!
+2026-05-09 18:50:58,638 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 18:50:59,020 [INFO] Hybrid engine: ML models loaded
+2026-05-09 18:50:59,021 [INFO] Hybrid engine: YARA available = False
+2026-05-09 18:50:59,021 [INFO] ML models loaded successfully
+2026-05-09 18:50:59,433 [INFO] Database tables created/verified
+2026-05-09 18:50:59,434 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 18:50:59,527 [WARNING]  * Debugger is active!
+2026-05-09 18:50:59,534 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 18:50:59,870 [INFO] Hybrid engine: ML models loaded
+2026-05-09 18:50:59,871 [INFO] Hybrid engine: YARA available = False
+2026-05-09 18:50:59,871 [INFO] ML models loaded successfully
+2026-05-09 18:51:00,248 [INFO] 127.0.0.1 - - [09/May/2026 18:51:00] "[31m[1mGET /api/history?page=1&per_page=15 HTTP/1.1[0m" 401 -
+2026-05-09 18:51:00,251 [INFO] 127.0.0.1 - - [09/May/2026 18:51:00] "[31m[1mGET /api/history/stats HTTP/1.1[0m" 401 -
+2026-05-09 18:51:06,538 [INFO] 127.0.0.1 - - [09/May/2026 18:51:06] "[31m[1mPOST /api/analyze HTTP/1.1[0m" 401 -
+2026-05-09 18:51:11,537 [INFO] 127.0.0.1 - - [09/May/2026 18:51:11] "[31m[1mPOST /api/analyze HTTP/1.1[0m" 401 -
+2026-05-09 18:55:58,876 [INFO] 127.0.0.1 - - [09/May/2026 18:55:58] "[35m[1mPOST /api/auth/register HTTP/1.1[0m" 201 -
+2026-05-09 18:55:58,920 [INFO] 127.0.0.1 - - [09/May/2026 18:55:58] "GET /api/auth/me HTTP/1.1" 200 -
+2026-05-09 18:56:16,958 [INFO] Analyzing file: backup_xlsx.ykcol (user=1)
+2026-05-09 18:56:17,291 [INFO] Analysis complete: 'backup_xlsx.ykcol' → locky=True, variant=locky-odin, confidence=0.39, time=0.34s
+2026-05-09 18:56:17,293 [INFO] 127.0.0.1 - - [09/May/2026 18:56:17] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 18:56:24,340 [INFO] Analyzing file: config_pdf.petya (user=1)
+2026-05-09 18:56:24,468 [INFO] Analysis complete: 'config_pdf.petya' → locky=True, variant=petya, confidence=0.90, time=0.13s
+2026-05-09 18:56:24,470 [INFO] 127.0.0.1 - - [09/May/2026 18:56:24] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 18:56:31,874 [INFO] Analyzing file: database_sql.osiris (user=1)
+2026-05-09 18:56:32,076 [INFO] Analysis complete: 'database_sql.osiris' → locky=True, variant=locky-osiris, confidence=0.55, time=0.20s
+2026-05-09 18:56:32,077 [INFO] 127.0.0.1 - - [09/May/2026 18:56:32] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 18:56:40,141 [INFO] 127.0.0.1 - - [09/May/2026 18:56:40] "GET /api/history?page=1&per_page=15 HTTP/1.1" 200 -
+2026-05-09 18:56:40,453 [INFO] 127.0.0.1 - - [09/May/2026 18:56:40] "GET /api/history/stats HTTP/1.1" 200 -
+2026-05-09 18:56:51,244 [INFO] Analyzing file: 1-Search.pdf (user=1)
+2026-05-09 18:56:53,407 [INFO] Analysis complete: '1-Search.pdf' → locky=False, variant=clean, confidence=0.91, time=2.20s
+2026-05-09 18:56:53,410 [INFO] 127.0.0.1 - - [09/May/2026 18:56:53] "POST /api/analyze HTTP/1.1" 200 -
+2026-05-09 18:56:56,424 [INFO] 127.0.0.1 - - [09/May/2026 18:56:56] "GET /api/history?page=1&per_page=15 HTTP/1.1" 200 -
+2026-05-09 18:56:56,730 [INFO] 127.0.0.1 - - [09/May/2026 18:56:56] "GET /api/history/stats HTTP/1.1" 200 -
+2026-05-09 18:58:10,754 [INFO] Database tables created/verified
+2026-05-09 18:58:10,755 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 18:58:10,858 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.4:5000
+2026-05-09 18:58:10,858 [INFO] [33mPress CTRL+C to quit[0m
+2026-05-09 18:58:10,862 [INFO]  * Restarting with stat
+2026-05-09 18:58:11,262 [INFO] Hybrid engine: ML models loaded
+2026-05-09 18:58:11,262 [INFO] Hybrid engine: YARA available = False
+2026-05-09 18:58:11,262 [INFO] ML models loaded successfully
+2026-05-09 18:58:13,852 [INFO] Database tables created/verified
+2026-05-09 18:58:13,852 [INFO] yara-python not installed — using pure-Python pattern matcher
+2026-05-09 18:58:13,907 [WARNING]  * Debugger is active!
+2026-05-09 18:58:13,913 [INFO]  * Debugger PIN: 727-247-084
+2026-05-09 18:58:14,369 [INFO] Hybrid engine: ML models loaded
+2026-05-09 18:58:14,370 [INFO] Hybrid engine: YARA available = False
+2026-05-09 18:58:14,370 [INFO] ML models loaded successfully

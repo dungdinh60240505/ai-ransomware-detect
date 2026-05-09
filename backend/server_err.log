@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\backend\app.py", line 532, in <module>
+    application = create_app()
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\backend\app.py", line 65, in create_app
+    from models import db, User, Analysis
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\backend\models\__init__.py", line 3, in <module>
+    from .dataset_generator import DatasetGenerator, Sample
+  File "D:\PTIT\BTL MMHCS\ai_ransomware\backend\models\dataset_generator.py", line 16, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'

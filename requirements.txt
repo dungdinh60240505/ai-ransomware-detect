@@ -1,0 +1,19 @@
+# AI Ransomware Detection System - Locky Variant Analyzer
+# ─────────────────────────────────────────────────────────────
+# Project: AI Ransomware Locky Detection
+# Author:  BTL MMHCS - PTIT
+# Version: 1.0.0
+# ─────────────────────────────────────────────────────────────
+
+flask>=3.0.0
+flask-cors>=4.0.0
+flask-sqlalchemy>=3.1.0
+flask-jwt-extended>=4.6.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+joblib>=1.3.0
+tqdm>=4.65.0
+python-magic>=0.4.27
+pycryptodome>=3.19.0       # AES/RSA crypto for ransomware simulation
+yara-python>=4.3.0         # YARA rules engine (optional: falls back to pure-Python if unavailable)
